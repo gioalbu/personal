@@ -34,11 +34,11 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		E10000000000000000000001 /* RemoveAudio */ = {isa = PBXNativeTarget; buildConfigurationList = F10000000000000000000002 /* Build configuration list for PBXNativeTarget "RemoveAudio" */; buildPhases = (C10000000000000000000001 /* Frameworks */, C10000000000000000000002 /* Sources */, C10000000000000000000003 /* Resources */, ); buildRules = (); dependencies = (); name = RemoveAudio; productName = RemoveAudio; productReference = B10000000000000000000006 /* RemoveAudio.app */; productType = "com.apple.product-type.application"; };
+		E10000000000000000000001 /* RemoveAudio */ = {isa = PBXNativeTarget; buildConfigurationList = F20000000000000000000002 /* Build configuration list for PBXNativeTarget "RemoveAudio" */; buildPhases = (C10000000000000000000001 /* Frameworks */, C10000000000000000000002 /* Sources */, C10000000000000000000003 /* Resources */, ); buildRules = (); dependencies = (); name = RemoveAudio; productName = RemoveAudio; productReference = B10000000000000000000006 /* RemoveAudio.app */; productType = "com.apple.product-type.application"; };
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		E10000000000000000000002 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = YES; LastUpgradeCheck = 1600; TargetAttributes = {E10000000000000000000001 = {CreatedOnToolsVersion = 16.0; }; }; }; buildConfigurationList = F10000000000000000000001 /* Build configuration list for PBXProject "RemoveAudio" */; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base, ); mainGroup = D10000000000000000000001; productRefGroup = D10000000000000000000004 /* Products */; projectDirPath = ""; projectRoot = ""; targets = (E10000000000000000000001 /* RemoveAudio */, ); };
+		E10000000000000000000002 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = YES; LastUpgradeCheck = 1600; TargetAttributes = {E10000000000000000000001 = {CreatedOnToolsVersion = 16.0; }; }; }; buildConfigurationList = F20000000000000000000001 /* Build configuration list for PBXProject "RemoveAudio" */; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base, ); mainGroup = D10000000000000000000001; productRefGroup = D10000000000000000000004 /* Products */; projectDirPath = ""; projectRoot = ""; targets = (E10000000000000000000001 /* RemoveAudio */, ); };
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
@@ -57,8 +57,8 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		F10000000000000000000001 /* Build configuration list for PBXProject "RemoveAudio" */ = {isa = XCConfigurationList; buildConfigurations = (F10000000000000000000001 /* Project Debug */, F10000000000000000000002 /* Project Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
-		F10000000000000000000002 /* Build configuration list for PBXNativeTarget "RemoveAudio" */ = {isa = XCConfigurationList; buildConfigurations = (F10000000000000000000003 /* Target Debug */, F10000000000000000000004 /* Target Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		F20000000000000000000001 /* Build configuration list for PBXProject "RemoveAudio" */ = {isa = XCConfigurationList; buildConfigurations = (F10000000000000000000001 /* Project Debug */, F10000000000000000000002 /* Project Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		F20000000000000000000002 /* Build configuration list for PBXNativeTarget "RemoveAudio" */ = {isa = XCConfigurationList; buildConfigurations = (F10000000000000000000003 /* Target Debug */, F10000000000000000000004 /* Target Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
 /* End XCConfigurationList section */
 	};
 	rootObject = E10000000000000000000002 /* Project object */;
