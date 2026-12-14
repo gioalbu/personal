@@ -87,8 +87,6 @@ struct ContentView: View {
             .padding(20)
             .background(background.ignoresSafeArea())
             .navigationTitle("Remove Audio")
-            .navigationBarTitleDisplayMode(.inline)
-            .toolbarColorScheme(.dark, for: .navigationBar)
             .tint(gold)
         }
         .preferredColorScheme(.dark)
